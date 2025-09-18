@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aryan Singh — Personal Website</title>
+    <meta name="description" content="Personal website of Aryan Singh: intro, experience, skills, and projects." />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Primary">
+        <a class="brand" href="#about">Aryan Singh</a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#interests">Interests</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="section hero">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1>Hi, I'm <span class="gradient-text">Aryan Singh</span> <span class="wave">👋</span></h1>
+              <p class="lead">
+                I'm a third-year Computer Science student at Georgia Tech, specializing in Intelligence and Systems Architecture. 
+                From designing low-latency telemetry pipelines at SpaceX to creating AI-powered trading algorithms, 
+                I love diving deep into distributed systems and low-level optimization. My goal is to build 
+                infrastructure that handles millions of users while maintaining sub-millisecond performance.
+              </p>
+              <div class="cta-row">
+                <a class="btn primary" href="Singh_Aryan_Resume.pdf" target="_blank" rel="noreferrer noopener">
+                  <i class="devicon-github-original"></i> View Resume
+                </a>
+                <a class="btn" href="#contact">
+                  <i class="devicon-github-original"></i> Let's Chat
+                </a>
+              </div>
+            </div>
+            <div class="hero-visual">
+              <div class="personal-traits">
+                <div class="fun-facts">
+                  <div class="fact-item">
+                    <span class="fact-icon">⚡</span>
+                    <span>Performance obsessed</span>
+                  </div>
+                  <div class="fact-item">
+                    <span class="fact-icon">🚀</span>
+                    <span>Fast-paced</span>
+                  </div>
+                  <div class="fact-item">
+                    <span class="fact-icon">🎯</span>
+                    <span>Results-driven</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section alt">
+        <div class="container">
+          <h2>Experience</h2>
+          <div class="timeline">
+            <article class="item">
+              <header class="item-header">
+                <div class="company-info">
+                  <img src="spacex.png" alt="SpaceX" class="company-logo">
+                  <div>
+                    <h3>Software Engineering Intern</h3>
+                    <span class="meta">SpaceX • May 2025 — Aug 2025</span>
+                  </div>
+                </div>
+              </header>
+              <ul>
+                <li>Built real-time monitoring system for SpaceX's global satellite network, processing data from 150+ satellites</li>
+                <li>Created API that helps engineers quickly identify and fix network issues, reducing response time by 60%</li>
+                <li>Designed logging system that replaced expensive legacy tools, saving the company over $50K annually</li>
+              </ul>
+            </article>
+            <article class="item">
+              <header class="item-header">
+                <div class="company-info">
+                  <img src="strike.png" alt="Strike" class="company-logo">
+                  <div>
+                    <h3>Software Developer</h3>
+                    <span class="meta">Strike (YC W25) • Mar 2025 — Present</span>
+                  </div>
+                </div>
+              </header>
+              <ul>
+                <li>Developed AI system that lets users ask questions about sports data in plain English</li>
+                <li>Built interface that converts natural language to database queries, handling over 1 million data points</li>
+                <li>Launched AI assistant for 200k+ users on mobile app and Discord, making sports insights accessible to everyone</li>
+              </ul>
+            </article>
+            <article class="item">
+              <header class="item-header">
+                <div class="company-info">
+                  <img src="infineon.png" alt="Infineon Technologies" class="company-logo">
+                  <div>
+                    <h3>Software Engineering Intern</h3>
+                    <span class="meta">Infineon Technologies • May 2024 — Aug 2024</span>
+                  </div>
+                </div>
+              </header>
+              <ul>
+                <li>Built high-speed data processing system for network devices, handling real-time information streams</li>
+                <li>Optimized system performance to make data processing twice as fast through smart parallelization</li>
+                <li>Created database system to store and analyze device data for machine learning applications</li>
+              </ul>
+            </article>
+            <article class="item">
+              <header class="item-header">
+                <div class="company-info">
+                  <img src="trading.png" alt="Georgia Tech Trading" class="company-logo">
+                  <div>
+                    <h3>Software Engineer</h3>
+                    <span class="meta">Georgia Tech Trading • Jan 2024 — Aug 2024</span>
+                  </div>
+                </div>
+              </header>
+              <ul>
+                <li>Developed AI models to predict market volatility for investment funds, helping traders make better decisions</li>
+                <li>Built testing system that analyzed 500+ market indicators to validate trading strategies</li>
+                <li>Optimized data processing pipelines on AWS, making queries 40% faster for the trading team</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <div class="skills-grid">
+            <article class="skill-card">
+              <header>
+                <div class="pill">Languages</div>
+                <p>Strong foundations with focus on performance and readability.</p>
+              </header>
+              <div class="badges">
+                <span class="badge lang"><i class="devicon-python-plain icon"></i>Python</span>
+                <span class="badge lang"><i class="devicon-cplusplus-plain icon"></i>C++</span>
+                <span class="badge lang"><i class="devicon-java-plain icon"></i>Java</span>
+                <span class="badge lang"><i class="devicon-typescript-plain icon"></i>TypeScript</span>
+                <span class="badge lang"><i class="devicon-go-plain icon"></i>Go</span>
+                <span class="badge lang"><i class="devicon-javascript-plain icon"></i>JavaScript</span>
+                <span class="badge lang"><i class="devicon-c-plain icon"></i>C</span>
+                <span class="badge lang"><i class="devicon-mysql-plain icon"></i>SQL</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <header>
+                <div class="pill">Frameworks & Libraries</div>
+                <p>Full‑stack experience across data, backend, and web UI.</p>
+              </header>
+              <div class="badges">
+                <span class="badge framework"><i class="devicon-react-original icon"></i>React</span>
+                <span class="badge framework"><i class="devicon-nodejs-plain icon"></i>Node.js</span>
+                <span class="badge framework"><i class="devicon-flask-original icon"></i>Flask</span>
+                <span class="badge framework"><i class="devicon-django-plain icon"></i>Django</span>
+                <span class="badge framework"><i class="devicon-pandas-original icon"></i>Pandas</span>
+                <span class="badge framework"><i class="devicon-numpy-original icon"></i>NumPy</span>
+                <span class="badge framework"><i class="devicon-tensorflow-original icon"></i>TensorFlow</span>
+                <span class="badge framework"><i class="devicon-mongodb-plain icon"></i>MongoDB</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <header>
+                <div class="pill">Tools & Platforms</div>
+                <p>Cloud‑native, CI/CD, and service interoperability.</p>
+              </header>
+              <div class="badges">
+                <span class="badge tool"><i class="devicon-docker-plain icon"></i>Docker</span>
+                <span class="badge tool"><i class="devicon-kubernetes-plain icon"></i>Kubernetes</span>
+                <span class="badge tool"><i class="devicon-git-plain icon"></i>Git</span>
+                <span class="badge tool"><i class="devicon-amazonwebservices-original icon"></i>AWS</span>
+                <span class="badge tool"><i class="devicon-googlecloud-plain icon"></i>GCP</span>
+                <span class="badge tool"><i class="devicon-azure-plain icon"></i>Azure</span>
+                <span class="badge tool"><i class="devicon-html5-plain icon"></i>HTML/CSS</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section alt">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="projects-container">
+            <article class="project-card" data-project="sol-bot">
+              <div class="project-header" onclick="toggleProject('sol-bot')">
+                <div class="project-title">
+                  <i class="devicon-cplusplus-plain project-icon"></i>
+                  <h3>SOL Coin Trading Bot</h3>
+                </div>
+                <i class="expand-icon">+</i>
+              </div>
+              <div class="project-summary">
+                <p>Built an automated cryptocurrency trading bot that analyzes market patterns and executes trades. Used machine learning to identify profitable opportunities and achieved 32% returns by combining fast C++ execution with smart Python strategies.</p>
+                <div class="tech-stack">
+                  <span class="tech-tag">C++</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">WebSockets</span>
+                  <span class="tech-tag">HPC</span>
+                </div>
+              </div>
+              <div class="project-details">
+                <div class="detail-section">
+                  <h4>🎯 Challenge</h4>
+                  <p>Cryptocurrency markets are highly volatile and require split-second decisions. Traditional trading strategies often miss profitable opportunities due to latency and lack of real-time analysis.</p>
+                </div>
+                <div class="detail-section">
+                  <h4>💡 Solution</h4>
+                  <p>Developed a multi-threaded trading bot using C++ for ultra-low latency execution and Python for machine learning analysis. The bot uses Gaussian Mixture Models to cluster market volume patterns and binary classification to generate trade signals.</p>
+                </div>
+                <div class="detail-section">
+                  <h4>🚀 Results</h4>
+                  <p>Achieved 32% profit through optimized buy/sell strategies. The system processes market data in real-time using WebSocket connections and executes trades within milliseconds of identifying opportunities.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project="genetf">
+              <div class="project-header" onclick="toggleProject('genetf')">
+                <div class="project-title">
+                  <i class="devicon-python-plain project-icon"></i>
+                  <h3>GenETF</h3>
+                </div>
+                <i class="expand-icon">+</i>
+              </div>
+              <div class="project-summary">
+                <p>Created an intelligent system that automatically groups similar stocks and builds investment portfolios. Used advanced math to reduce data complexity while keeping 95% accuracy, making the system 65% faster. Built a complete platform that can handle 1000+ requests per second, helping investors make smarter decisions with AI-powered insights.</p>
+                <div class="tech-stack">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">SciPy</span>
+                  <span class="tech-tag">PCA</span>
+                  <span class="tech-tag">Clustering</span>
+                  <span class="tech-tag">Docker</span>
+                  <span class="tech-tag">Grafana</span>
+                </div>
+              </div>
+              <div class="project-details">
+                <div class="detail-section">
+                  <h4>🎯 Challenge</h4>
+                  <p>Traditional ETF construction is manual and time-consuming. Investors need dynamic, data-driven portfolio formation that can adapt to market changes in real-time.</p>
+                </div>
+                <div class="detail-section">
+                  <h4>💡 Solution</h4>
+                  <p>Built a hierarchical clustering pipeline for 5K+ equities using embedding similarity. Implemented PCA reduction (1024→349 dims, 95% variance retained) to optimize performance and used constrained nonlinear optimization for portfolio allocation.</p>
+                </div>
+                <div class="detail-section">
+                  <h4>🚀 Results</h4>
+                  <p>Reduced clustering latency by 65% while maintaining 95% accuracy. The system handles 1000+ requests per second with <1s response time, maximizing Sharpe ratio >2.9 under leverage and weight constraints.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project="home-loan">
+              <div class="project-header" onclick="toggleProject('home-loan')">
+                <div class="project-title">
+                  <i class="devicon-python-plain project-icon"></i>
+                  <h3>Home A Loan</h3>
+                </div>
+                <i class="expand-icon">+</i>
+              </div>
+              <div class="project-summary">
+                <p>Built a smart system that helps banks predict which loans might default by analyzing 200+ factors about borrowers. Combined multiple AI models to achieve 85% accuracy, helping financial institutions make better lending decisions and reduce risk.</p>
+                <div class="tech-stack">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Flask</span>
+                  <span class="tech-tag">scikit-learn</span>
+                  <span class="tech-tag">Pandas</span>
+                </div>
+              </div>
+              <div class="project-details">
+                <div class="detail-section">
+                  <h4>🎯 Challenge</h4>
+                  <p>Banks need to accurately assess loan default risk to minimize losses while maintaining competitive lending rates. Traditional scoring methods often miss important patterns in borrower data.</p>
+                </div>
+                <div class="detail-section">
+                  <h4>💡 Solution</h4>
+                  <p>Developed an ensemble model combining LightGBM, regression, and XGBoost algorithms. Analyzed 200+ borrower variables including income, credit history, employment status, and demographic factors to predict default probability.</p>
+                </div>
+                <div class="detail-section">
+                  <h4>🚀 Results</h4>
+                  <p>Achieved 85% accuracy in predicting loan defaults, significantly outperforming traditional scoring methods. The system helps banks make more informed lending decisions and reduce financial risk.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="interests" class="section">
+        <div class="container">
+          <h2>Interests & Passions</h2>
+          <div class="interests-grid">
+            <div class="interest-card">
+              <div class="interest-icon">
+                <i class="devicon-docker-plain"></i>
+              </div>
+              <h3>Distributed Systems</h3>
+            </div>
+            <div class="interest-card">
+              <div class="interest-icon">
+                <i class="devicon-tensorflow-original"></i>
+              </div>
+              <h3>Deep Learning</h3>
+            </div>
+            <div class="interest-card">
+              <div class="interest-icon">
+                <i class="devicon-cplusplus-plain"></i>
+              </div>
+              <h3>Trading Systems</h3>
+            </div>
+            <div class="interest-card">
+              <div class="interest-icon">
+                <span class="soccer-emoji">⚽</span>
+              </div>
+              <h3>Soccer</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2>Contact</h2>
+          <div class="contact-content">
+            <p>
+              Let's connect! I'm always excited to discuss new opportunities, 
+              collaborate on interesting projects, or just chat about technology.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:aryan0.singh05@gmail.com" class="contact-link">
+                <i class="devicon-github-original"></i>
+                <span>aryan0.singh05@gmail.com</span>
+              </a>
+              <a href="https://www.linkedin.com/in/aryansingh7" target="_blank" rel="noreferrer noopener" class="contact-link">
+                <i class="devicon-linkedin-plain"></i>
+                <span>LinkedIn Profile</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Aryan Singh</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
